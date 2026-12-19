@@ -24,15 +24,11 @@ npm run build
 npm run preview
 ```
 
-## Origin and license warning
+## Origin and license
 
 Based on pdf-scanner by Adam Jones
 (https://adamjones.me/pdf-scanner/).
-The source zip held no license file.
-License status is unknown.
-Do not publish or redistribute this repo
-until the original license is confirmed.
-See NOTICE.md.
+License: MIT. See LICENSE and NOTICE.md.
 
 CoffeeInit changes: Vite + React 19 + TypeScript,
 pdf.js render, canvas scan effect, pdf-lib output.

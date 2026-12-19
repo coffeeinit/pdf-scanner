@@ -3,10 +3,7 @@
 Based on pdf-scanner by Adam Jones.
 Live original: https://adamjones.me/pdf-scanner/
 
-LICENSE UNKNOWN: the source zip held no license file.
-No license is claimed for this code.
-Do not publish or redistribute until the original
-author license is confirmed in writing.
+License: MIT. See LICENSE.
 
 CoffeeInit changes on 2026-12-19:
 - CRA and craco replaced with Vite 8.

@@ -1,7 +1,6 @@
 # Notice
 
-Based on pdf-scanner by Adam Jones.
-Live original: https://adamjones.me/pdf-scanner/
+CoffeeInit pdf-scanner.
 
 License: MIT. See LICENSE.
 
